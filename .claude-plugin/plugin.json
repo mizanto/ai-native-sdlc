@@ -7,6 +7,5 @@
     "email": "sleepoke@gmail.com"
   },
   "license": "MIT",
-  "types": "./types/index.d.ts",
   "keywords": ["sdlc", "spec-driven", "workflow", "planning", "review"]
 }
